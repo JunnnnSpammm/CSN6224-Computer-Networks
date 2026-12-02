@@ -23,3 +23,29 @@
 8. Attenuation refers to the loss of ***energy*** as a signal travels through a medium.
 9. The three major causes of transmission impairment are attenuation, distortion, and ***noise***.
 10. Latency is made up of four components: propagation time, transmission time, queuing time, and ***processing delay***.
+
+## Week 3
+
+1. Transmission media are controlled directly by the ***physical*** layer and are sometimes referred to as belonging to layer zero.
+2. Guided media include twisted-pair, coaxial cable, and ***fiber-optic*** cable.
+3. In twisted-pair cable, twisting the wires helps reduce the effect of ***electromagnetic interference*** and maintain balance.
+4. Coaxial cable carries signals of ***higher*** frequency ranges compared to twisted-pair cable.
+5. In optical fiber, a glass or plastic core is surrounded by a ***cladding*** that reflects the light back into the core.
+6. Wireless transmission includes three main categories: radio waves, microwaves, and ***infrared***.
+7. A frame is the data-link layer unit that encapsulates a network-layer ***datagram*** before transmission.
+8. In link-layer addressing, a unicast address represents one-to-***one*** communication.
+9. A link-layer broadcast address in Ethernet consists of all ***ones*** in hexadecimal form.
+10. The protocol responsible for mapping an IP address to a link-layer (MAC) address is the ***Address Resolution*** protocol.
+
+## Week 4
+
+1. A ***single***-bit error means only 1 bit is changed, while a **burst** error means 2 or more bits are changed.
+2. To detect or correct errors, we add extra bits called ***redundant*** bits to the transmitted data.
+3. Error ***detection*** only checks if an error happened, while error ***correction*** must locate and fix the corrupted bits.
+4. In block coding, a dataword of k bits is mapped into a codeword of ***n*** bits.
+5. The Hamming distance is the number of ***differing*** bit positions between two codewords.
+6. A receiver detects an error when the received codeword is not in the list of valid ***codewords***.
+7. CRC uses ***modulo***-2 division to generate a remainder appended to the dataword.
+8. In the checksum method, the receiver accepts the message only if the final ***checksum*** equals all zeros.
+9. Interleaving rearranges data so that ***burst*** errors become spread-out errors.
+10. In compounding, a low-resolution ***redundant*** copy of each packet is combined with the next packet.

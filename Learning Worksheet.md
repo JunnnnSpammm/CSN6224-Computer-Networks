@@ -49,3 +49,16 @@
 8. In the checksum method, the receiver accepts the message only if the final ***checksum*** equals all zeros.
 9. Interleaving rearranges data so that ***burst*** errors become spread-out errors.
 10. In compounding, a low-resolution ***redundant*** copy of each packet is combined with the next packet.
+
+## Week 5
+
+1. The two main responsibilities of the data link layer are ***flow*** control and ***error*** control.
+2. Flow control ensures that the ***receiving*** device does not get overwhelmed by too many incoming frames.
+3. Error control in the data link layer is implemented using Automatic Repeat Request (***ARQ***).
+4. In Stop-and-Wait ARQ, both data frames and ACK frames are numbered alternately ***0*** and ***1***.
+5. In Stop-and-Wait ARQ, the sender keeps a copy of the last frame until an ***acknowledgment (ACK)*** is received.
+6. In case of a lost or damaged frame, the receiver simply ***discards*** the frame and sends no ACK.
+7. In bidirectional transmission, combining data and ACK into one frame is known as ***piggybacking***.
+8. In HDLC, the flag field uses the 8-bit pattern ***01111110*** to mark the start and end of a frame.
+9. HDLC uses bit ***stuffing*** to prevent the flag pattern from accidentally appearing inside the data field.
+10. Every HDLC frame contains a Frame Check Sequence (FCS) field that carries a ***CRC*** code used for error detection.

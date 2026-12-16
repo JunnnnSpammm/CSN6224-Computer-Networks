@@ -62,3 +62,16 @@
 8. In HDLC, the flag field uses the 8-bit pattern ***01111110*** to mark the start and end of a frame.
 9. HDLC uses bit ***stuffing*** to prevent the flag pattern from accidentally appearing inside the data field.
 10. Every HDLC frame contains a Frame Check Sequence (FCS) field that carries a ***CRC*** code used for error detection.
+
+## Week 6
+
+1. When multiple nodes share a common link, we need a ***multiple*** access protocol to coordinate access to the medium.
+2. All multiple access protocols belong to a sublayer of the data link layer called ***Media*** Access Control (MAC).
+3. In random access protocols, stations do not have assigned control; instead they ***compete*** with one another to access the medium.
+4. ALOHA has no carrier sensing and therefore suffers from potential ***collision*** when two stations send at the same time.
+5. CSMA reduces collisions by requiring each station to first ***listen to*** the medium before transmitting.
+6. In CSMA, the vulnerable time is equal to the ***propagation*** delay, the time needed for a signal to travel across the medium.
+7. CSMA/CD improves CSMA by adding a procedure for collision ***detection***, allowing stations to stop transmitting when a collision occurs.
+8. CSMA/CA avoids collisions by using an interframe space (IFS) and a random ***backoff*** window before sending.
+9. In controlled access protocols such as polling, a ***primary*** station controls which secondary device is allowed to send.
+10. In token passing, a station may send data only when it receives a special frame called a ***token***.
